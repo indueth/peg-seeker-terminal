@@ -11,7 +11,7 @@ import packageJson from '../../../package.json'
 
 export function SettingsFeatureEntry() {
   const { tintColor } = useTheme()
-  const appName = Constants.expoConfig?.name ?? 'Seeker Terminal'
+  const appName = Constants.expoConfig?.name ?? 'PEG'
   const appVersion = packageJson.version
 
   return (

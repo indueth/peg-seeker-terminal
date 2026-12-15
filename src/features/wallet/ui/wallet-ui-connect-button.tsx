@@ -2,8 +2,6 @@ import { Button, type ButtonRootProps } from 'heroui-native/button'
 import { useToast } from 'heroui-native/toast'
 import type { PropsWithChildren } from 'react'
 
-import { formatError } from '@/features/wallet/util/format-error'
-
 const WALLET_CONNECT_TOAST_ID = 'wallet-connect-error'
 
 function getErrorCode(error: unknown) {
@@ -56,7 +54,7 @@ export function WalletUiConnectButton({
         actionLabel: 'Try again',
         description: isCanceled
           ? 'The wallet connection request was dismissed before authorization completed.'
-          : formatError(error),
+          : 'Unable to connect to your wallet. Make sure a wallet is available, then try again.',
         duration: 'persistent',
         id: WALLET_CONNECT_TOAST_ID,
         label: isCanceled ? 'Wallet connection canceled' : 'Could not connect wallet',

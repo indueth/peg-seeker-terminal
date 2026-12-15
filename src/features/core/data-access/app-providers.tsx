@@ -10,7 +10,7 @@ import { ClusterProvider, useAppCluster } from '@/features/cluster/data-access/c
 import { createClusterProps } from '@/features/cluster/data-access/create-cluster-props'
 import { ShellUiThemeStatusBar } from '@/features/shell/ui/shell-ui-theme-status-bar'
 
-const identity: AppIdentity = { name: 'Seeker Terminal', uri: 'seeker-terminal://seeker-terminal' }
+const identity: AppIdentity = { name: 'PEG', uri: 'seeker-terminal://seeker-terminal' }
 const queryClient = new QueryClient()
 const clusterConfig = createClusterProps()
 

@@ -75,8 +75,8 @@ export function SettingsFeatureCluster() {
                     return next
                   })
                   setStatus(`${selectedCluster.label} URL updated.`)
-                } catch (error) {
-                  setStatus(error instanceof Error ? error.message : 'Unable to update cluster URL.')
+                } catch {
+                  setStatus('Unable to update this RPC URL. Check the URL and try again.')
                 }
               }}
             >

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3a29b" />
+    <meta
+      name="description"
+      content="PEG brings Solana pool discovery, token audits, and wallet-approved swaps to Seeker."
+    />
+    <title>PEG. See the market. Keep the keys.</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script>
+      document.documentElement.classList.add('js')
+    </script>
+    <script src="/config.js" defer></script>
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-nav">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="PEG home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="/assets/peg-mark.svg" width="28" height="28" alt="" />
+          </span>
+          <span>PEG</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#product">The app</a>
+          <a href="#wallet">Your wallet</a>
+          <a href="#install">Try the app</a>
+        </nav>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-haspopup="dialog"
+          aria-controls="site-menu"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="menu-glyph" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <dialog class="menu-dialog" id="site-menu" aria-labelledby="menu-title" data-menu-dialog>
+      <div class="menu-dialog-inner">
+        <div class="menu-dialog-top">
+          <a class="brand" href="#top" aria-label="PEG home">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="/assets/peg-mark.svg" width="28" height="28" alt="" />
+            </span>
+            <span>PEG</span>
+          </a>
+          <button class="menu-close" type="button" aria-label="Close navigation" data-menu-close>
+            <span aria-hidden="true">Close</span>
+          </button>
+        </div>
+        <h2 id="menu-title">Explore PEG</h2>
+        <nav class="dialog-links" aria-label="Site sections">
+          <a href="#product">The app</a>
+          <a href="#wallet">Your wallet</a>
+          <a href="#install">Try the app</a>
+          <a href="#questions">Questions</a>
+        </nav>
+      </div>
+    </dialog>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">See the market.<br />Keep the keys.</h1>
+            <p class="lead">Discover Solana pools, inspect token risk, and prepare wallet-approved swaps.</p>
+            <div class="hero-actions" id="install">
+              <button class="button button-primary" type="button" data-install-action disabled>
+                Download for Seeker
+              </button>
+              <a class="button button-quiet" href="https://peg-app-preview.vercel.app/">Open live app preview</a>
+              <a class="button button-quiet" href="#product">Explore PEG</a>
+            </div>
+            <p class="install-note" id="install-note" role="status">
+              Install PEG on your Seeker phone. Wallet approvals happen in the native Android app.
+            </p>
+          </div>
+
+          <figure class="hero-scene">
+            <div class="orbit-stage" aria-hidden="true">
+              <span class="orbit orbit-outer"></span>
+              <span class="orbit orbit-inner"></span>
+              <span class="orbit orbit-core"></span>
+            </div>
+            <div class="app-device" aria-label="PEG shown on an Android phone">
+              <span class="device-key device-key-volume" aria-hidden="true"></span>
+              <span class="device-key device-key-power" aria-hidden="true"></span>
+              <div class="device-screen">
+                <iframe
+                  src="https://peg-app-preview.vercel.app/"
+                  title="Live preview of the PEG Seeker Terminal app"
+                  loading="eager"
+                  tabindex="-1"
+                  aria-hidden="true"
+                ></iframe>
+              </div>
+            </div>
+          </figure>
+        </div>
+        <a class="scroll-cue" href="#product">
+          <span>Scroll to explore</span>
+          <span class="scroll-cue-mark" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <section class="product-tour section-space" id="product" aria-labelledby="product-title">
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="product-title">From discovery to decision.</h2>
+            <p class="lead">One connected flow from pool scan through wallet approval.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card feature-radar reveal" id="radar" data-reveal>
+              <div class="feature-copy">
+                <h3>Radar</h3>
+                <p>Browse trending and new Solana pools, then filter by liquidity before opening a token.</p>
+              </div>
+              <div class="feature-visual radar-visual" aria-hidden="true">
+                <span class="visual-label">Pool discovery</span>
+                <span class="visual-line"><i></i><b></b></span>
+                <span class="visual-line"><i></i><b></b></span>
+                <span class="visual-line"><i></i><b></b></span>
+                <span class="visual-tags"><i>Trending</i><i>New pools</i></span>
+              </div>
+            </article>
+            <article class="feature-card feature-xray reveal" id="xray" data-reveal>
+              <div class="feature-copy">
+                <h3>X-Ray</h3>
+                <p>Review liquidity, on-chain activity, holder concentration, and project details together.</p>
+              </div>
+              <div class="feature-visual xray-visual" aria-hidden="true">
+                <span class="visual-label">Token audit</span>
+                <span class="audit-line"><i></i><b>Liquidity</b><em></em></span>
+                <span class="audit-line"><i></i><b>Holder mix</b><em></em></span>
+                <span class="audit-line"><i></i><b>Market activity</b><em></em></span>
+              </div>
+            </article>
+            <article class="feature-card feature-swap reveal" id="swap" data-reveal>
+              <div class="feature-copy">
+                <h3>Swap</h3>
+                <p>Request a Jupiter quote and review the transaction in your connected wallet.</p>
+              </div>
+              <div class="feature-visual swap-visual" aria-hidden="true">
+                <span class="swap-token">SOL</span>
+                <span class="swap-connector"></span>
+                <span class="swap-token swap-token-output">Token</span>
+                <span class="swap-review">Review in wallet</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="wallet-section section-space" id="wallet" aria-labelledby="wallet-title">
+        <div class="container wallet-grid reveal" data-reveal>
+          <h2 id="wallet-title">Your wallet keeps the final say.</h2>
+          <div class="wallet-copy">
+            <p class="lead">
+              PEG prepares the flow. Your Seeker wallet stays in control of connection, signatures, and approvals.
+            </p>
+            <dl class="wallet-facts">
+              <div>
+                <dt>Connect</dt>
+                <dd>Use a Seeker wallet or the template’s Mock MWA Wallet.</dd>
+              </div>
+              <div>
+                <dt>Verify</dt>
+                <dd>Check the connected wallet’s .skr domain and Seeker Genesis Token.</dd>
+              </div>
+              <div>
+                <dt>Approve</dt>
+                <dd>Review transaction requests in the wallet before they are sent.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="install-section section-space" aria-labelledby="install-title">
+        <div class="container install-grid">
+          <div class="install-art reveal" aria-hidden="true" data-reveal>
+            <span class="install-loop install-loop-one"></span>
+            <span class="install-loop install-loop-two"></span>
+            <span class="install-mark">
+              <img src="/assets/peg-mark.svg" width="92" height="92" alt="" />
+            </span>
+          </div>
+          <div class="install-copy reveal" data-reveal>
+            <h2 id="install-title">Install PEG on your Seeker.</h2>
+            <p class="lead">Download the Android app to explore Solana markets and prepare wallet-approved swaps.</p>
+            <div class="hero-actions">
+              <button class="button button-primary" type="button" data-install-action disabled>
+                Download for Seeker
+              </button>
+              <a class="button button-quiet" href="https://peg-app-preview.vercel.app/">Open live app preview</a>
+            </div>
+            <p class="install-note" id="install-note-bottom" role="status">The Android download is being prepared.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section section-space" id="questions" aria-label="Questions about PEG">
+        <div class="container faq-layout">
+          <h2>Good to know.</h2>
+          <div class="faq-list reveal" data-reveal>
+            <details>
+              <summary><span>Does PEG connect to my wallet?</span></summary>
+              <p>
+                The Android app uses Mobile Wallet Adapter and asks your wallet to approve signing and transaction
+                requests. The browser preview is for market-data exploration; wallet signing requires Android.
+              </p>
+            </details>
+            <details>
+              <summary><span>Is the APK ready to install?</span></summary>
+              <p>
+                Download the debug-signed APK to install PEG directly on a Seeker phone. This test build is not for
+                store submission; that requires a production signing key and store listing review.
+              </p>
+            </details>
+            <details>
+              <summary><span>Where does market data come from?</span></summary>
+              <p>
+                Pool and token data comes from GeckoTerminal through a small server-side proxy. The live phone preview
+                uses the same feed; the proxy works without a paid API key.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-about">
+          <a class="brand" href="#top" aria-label="PEG home">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="/assets/peg-mark.svg" width="28" height="28" alt="" />
+            </span>
+            <span>PEG</span>
+          </a>
+          <p>Explore Solana markets, inspect tokens, and keep every wallet approval in your hands.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <h2 class="footer-title">Explore PEG</h2>
+          <a href="#product">The app</a>
+          <a href="#wallet">Your wallet</a>
+          <a href="#questions">Questions</a>
+          <a href="#install">Try the app</a>
+          <a href="https://peg-app-preview.vercel.app/" target="_blank" rel="noopener noreferrer">Live app preview</a>
+        </nav>
+        <div class="footer-meta">
+          <a
+            class="geckoterminal-link"
+            href="https://www.geckoterminal.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Market data by GeckoTerminal, CoinGecko logo"
+          >
+            <img src="/assets/coingecko-logo.svg" width="30" height="30" alt="CoinGecko" loading="lazy" />
+          </a>
+          <p class="footer-copyright">© 2026 PEG. Solana market tools.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

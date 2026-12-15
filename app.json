@@ -2,7 +2,7 @@
   "expo": {
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#27292C",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -16,10 +16,11 @@
       "typedRoutes": true
     },
     "icon": "./assets/images/icon.png",
+    "version": "0.1.0",
     "ios": {
       "icon": "./assets/expo.icon"
     },
-    "name": "Seeker Terminal",
+    "name": "PEG",
     "orientation": "portrait",
     "plugins": [
       [
@@ -37,7 +38,7 @@
             "image": "./assets/images/splash-icon.png",
             "imageWidth": 76
           },
-          "backgroundColor": "#208AEF"
+          "backgroundColor": "#27292C"
         }
       ],
       "expo-status-bar",
@@ -48,7 +49,7 @@
     "userInterfaceStyle": "automatic",
     "web": {
       "favicon": "./assets/images/favicon.png",
-      "output": "static"
+      "output": "single"
     }
   }
 }
